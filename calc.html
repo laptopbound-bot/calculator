@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calc.css">
+    
+    <title>Document</title>
+</head>
+<body>
+    <div id="calc_container">
+        <input type="text" id="screen">
+        <div class="button_container">
+            <div class="buttons" onclick="clearScreen()">C</div>
+            <div class="buttons" onclick="appendOperator('/')">/</div>
+            <div class="buttons" onclick="appendOperator('*')">*</div>
+            <div id="button_backspace" onclick="backspace()">⌫</div>
+        </div>
+        <div class="button_container">
+            <div class="buttons" onclick="appendNumber('7')">7</div>
+            <div class="buttons" onclick="appendNumber('8')">8</div>
+            <div class="buttons" onclick="appendNumber('9')">9</div>
+            <div class="buttons" id="button1" onclick="appendOperator('-')">-</div>
+        </div>
+        <div class="button_container">
+            <div class="buttons" onclick="appendNumber('4')">4</div>
+            <div class="buttons" onclick="appendNumber('5')">5</div>
+            <div class="buttons" onclick="appendNumber('6')">6</div>
+            <div class="buttons" id="button1" onclick="appendOperator('+')">+</div>
+        </div>
+        <div class="button_container">
+                <div class="buttons" onclick="appendNumber('1')">1</div>
+                <div class="buttons" onclick="appendNumber('2')">2</div>
+                <div class="buttons" onclick="appendNumber('3')">3</div>
+                <div class="buttons" id="button1" onclick="calculate()">=</div>
+        </div>
+        <div class="button_container">
+            <div class="buttons" id="zero" onclick="appendNumber('0')">0</div>
+            <div class="buttons" onclick="appendOperator('.')">.</div>
+        </div>
+    </div>
+    <script src="calc.js"></script>
+</body>
+</html>
