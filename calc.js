@@ -2,7 +2,7 @@ function appendToScreen(value) {
     document.getElementById('screen').value += value;
 }
 
-function clearScreen() {
+function clear() {
     document.getElementById('screen').value = '';
 }
 function calculate() {
@@ -19,7 +19,7 @@ document.querySelectorAll('.buttons').forEach(button => {
     button.addEventListener('click', () => {
         const value = button.textContent;  
         if (value === 'C') {
-            clearScreen();
+            clear();
         } else if (value === '=') {
             calculate();
         } else {
@@ -28,7 +28,7 @@ document.querySelectorAll('.buttons').forEach(button => {
     });
 });
 
-function backspace() {
+function cancel() {
     const screen = document.getElementById('screen');
     screen.value = screen.value.slice(0, -1);
 }

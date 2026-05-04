@@ -75,6 +75,16 @@ body{
     cursor: pointer;
     transition: 0.1s;
 }
+.buttons:active{
+    background-color: gray;
+    transform: scale(1);
+    transition: 0.2s;
+}
+#button_backspace:active{
+    background-color: gray;
+    transform: scale(1);
+    transition: 0.2s;
+}
 #button1{
     background-color: goldenrod;
     width: 25%;
@@ -84,6 +94,11 @@ body{
     background-color: rgb(206, 173, 89);
     cursor: pointer;
     transition: 0.1s;
+}
+#button1:active{
+    background-color: gray;
+    transform: scale(1);
+    transition: 0.2s;
 }
 #zero{
     width: 50%;
